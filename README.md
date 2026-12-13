@@ -1,6 +1,8 @@
 UI Icons Pack
 32 original 16x16 UI icons, drawn in code (CC0). Palette: 11 colours.
 
+Full pack on Ko-fi: https://ko-fi.com/s/5f53fe79dc
+
 Files:
 - icons/: 16px PNG per icon
 - icons_x4/: 64px PNG per icon (nearest neighbour)
